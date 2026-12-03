@@ -1,0 +1,10 @@
+# VaultStatement VN v2.0.1 — Bảng Đối Chiếu Mã Băm Chính Thức (2026-12-03)
+
+## SHA-256
+09F495BEBE86CCF8C74DDBDE14EA0B2DF60EBB6FCB151E681C8716F2B655031D  VaultStatement_VN.exe
+
+## MD5
+06ACD36DE8E4FF511EA07AB0DE4935F8  VaultStatement_VN.exe
+
+## Dung Lượng
+924196 bytes (902.5 KB)  VaultStatement_VN.exe  (Windows 10/11 64-bit Độc Lập — MISA TT99 / Excel / CSV / Đốt PDF)
