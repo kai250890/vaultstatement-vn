@@ -1,8 +1,8 @@
-﻿# VaultStatement VN (`v2.2.0`) — Chuyển Sao Kê PDF Sang Excel, Tách Mã QR (VLOOKUP) & MISA Thông Tư 99/2025 (Thuần Native x64, 100% Offline)
+﻿# VaultStatement VN (`v2.2.1`) — Chuyển Sao Kê PDF Sang Excel, Tách Mã QR (VLOOKUP) & MISA Thông Tư 99/2025 (Thuần Native x64, 100% Offline)
 
 <p align="center">
   <a href="https://vn.vaultstatement.workers.dev">
-    <img src="./assets/og-vn.png" alt="VaultStatement VN v2.2.0 — Chuyển Sao Kê PDF Sang Excel & MISA Thông Tư 99/2025" width="100%" />
+    <img src="./assets/og-vn.png" alt="VaultStatement VN v2.2.1 — Chuyển Sao Kê PDF Sang Excel & MISA Thông Tư 99/2025" width="100%" />
   </a>
 </p>
 
@@ -18,10 +18,12 @@
 
 Cuối kỳ quyết toán, việc đưa các file sao kê PDF của doanh nghiệp lên các trang web chuyển đổi online tiềm ẩn rủi ro **lộ Số tài khoản, Số dư, danh sách nhà cung cấp và doanh thu thật**, trong khi copy thủ công sang Excel thường bị **gãy dòng diễn giải, vắt trang, đảo ngược ngày (Techcombank) hoặc lệch cột Nợ/Có**.
 
-**VaultStatement VN (`v2.2.0`)** là phần mềm **thuần mã máy Windows 64-bit độc lập** (`3.0 MB`, không cần `.NET`, bấm đúp chạy ngay không cần cài đặt, **tắt Wi-Fi / rút dây mạng vẫn hoạt động 100%**):
+**VaultStatement VN (`v2.2.1`)** là phần mềm **thuần mã máy Windows 64-bit độc lập** (`3.0 MB`, không cần `.NET`, bấm đúp chạy ngay không cần cài đặt, **tắt Wi-Fi / rút dây mạng vẫn hoạt động 100%**):
 
+- **⚠️ Bắt Lệch Số Dư Tới Từng `1đ` & Thanh Lọc Nhanh Phí NH / Lãi TG / Hoàn Tiền:**
+  - Tự động tô đỏ dòng sai lệch công thức số dư kèm nhãn độ lệch chính xác (`⚠ Lệch +1đ`, `⚠ Lệch -15.000đ`), có sẵn nút thử **Bẫy Lệch Số Dư (`1đ & Hoàn`)** ngay màn hình đầu và thanh chip lọc 1 chạm **Phí NH (`TK 6427`)**, **Lãi TG (`TK 515`)**, **Hoàn tiền / Đảo GD**, **Có Mã ĐH/QR**.
 - **🔎 Tách riêng Mã Đơn Hàng / Mã QR bằng Regex ra Cột D (`VLOOKUP` / `XLOOKUP`):**
-  - Tích hợp sẵn mẫu 1 chạm cho kế toán bán lẻ / F&B / TMĐT (`VietQR / SePay / VNPay`, `KiotViet / Sapo / POS`, `Shopee / TikTok Shop`, `Mã FT ngân hàng`) và ô nhập **Regex riêng** (tự lưu cấu hình mở lên chạy ngay).
+  - Chuẩn hóa bộ mẫu 1 chạm cho kế toán bán lẻ / F&B / TMĐT (`VietQR / SePay / VNPay`, `KiotViet / Sapo / POS365 / HĐ`, `Shopee / TikTok Shop / GHN`, `Mã tham chiếu NH`), chọn nhóm tự động lọc bảng ngay tức thì, không che nhầm mã đơn dài (`HD26...`, `SEVQR-...`) và hiện sẵn thẻ cấu hình mặc định ngay màn hình đầu mở lên chạy thẳng.
 - **🚀 Lõi Thuần Native `x86-64` Siêu Tốc & Bảo Mật:**
   - Biên dịch trực tiếp toàn bộ bộ bóc tách PDF, kiểm toán số dư `128-bit` và bộ xuất Excel/MISA ra mã máy 64-bit — **nhanh hơn 22–28%** so với các thế hệ trước.
 - **🇻🇳 Xuất thẳng chuẩn nhập khẩu MISA (`_MISA_Import.xlsx`):**
@@ -36,13 +38,13 @@ Cuối kỳ quyết toán, việc đưa các file sao kê PDF của doanh nghi�
 
 ---
 
-## Tải Bộ Cài Độc Lập & Kiểm Tra Mã Băm (`v2.2.0`)
+## Tải Bộ Cài Độc Lập & Kiểm Tra Mã Băm (`v2.2.1`)
 
 > **Lưu ý:** Kho lưu trữ này là cổng phân phối file thực thi chính thức, đối chiếu mã băm an toàn và tiếp nhận yêu cầu mẫu sao kê ngân hàng mới cho **VaultStatement VN**. Phần mềm có sẵn chế độ dùng thử miễn phí không giới hạn thời gian (15 dòng / 1 trang đốt PDF).
 
 | File thực thi | Hệ điều hành | Dung lượng | Mã băm `MD5` | Mã băm `SHA-256` |
 | :--- | :--- | :--- | :--- | :--- |
-| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.0 MB` (`3,157,028 B`) | `7A90C3BF0FCBC7740A75533175781F37` | `4E252049E2DB94B2141E244BEBF70A9F0795F766EA544597E8D093E4F7702FB3` |
+| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.0 MB` (`3,167,268 B`) | `FDBF303CEC3F07171456F59ED0A9B9A5` | `59F50859892BEBDC5727533E46B147FC1EBEB07331623428A03E86939FF6B543` |
 
 Kiểm tra nhanh trên Windows PowerShell:
 ```powershell
