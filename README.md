@@ -42,7 +42,7 @@ Cuối kỳ quyết toán, việc đưa các file sao kê PDF của doanh nghi�
 
 | File thực thi | Hệ điều hành | Dung lượng | Mã băm `MD5` | Mã băm `SHA-256` |
 | :--- | :--- | :--- | :--- | :--- |
-| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.0 MB` (`3,153,956 B`) | `8EC1A7D42FCA92D961553B7E0F0DCB10` | `4D4CC3AF6ED15D4CC9ED2C43F1704BD2DAC0720A260845D77E0E92762B8A8FAE` |
+| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.0 MB` (`3,157,028 B`) | `7A90C3BF0FCBC7740A75533175781F37` | `4E252049E2DB94B2141E244BEBF70A9F0795F766EA544597E8D093E4F7702FB3` |
 
 Kiểm tra nhanh trên Windows PowerShell:
 ```powershell
