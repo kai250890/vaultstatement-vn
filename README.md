@@ -1,8 +1,8 @@
-﻿# VaultStatement VN (`v2.1.0`) — Chuyển Sao Kê PDF Sang Excel & MISA Thông Tư 99/2025 (Thuần Native x64, 100% Offline)
+﻿# VaultStatement VN (`v2.2.0`) — Chuyển Sao Kê PDF Sang Excel, Tách Mã QR (VLOOKUP) & MISA Thông Tư 99/2025 (Thuần Native x64, 100% Offline)
 
 <p align="center">
   <a href="https://vn.vaultstatement.workers.dev">
-    <img src="./assets/og-vn.png" alt="VaultStatement VN v2.1.0 — Chuyển Sao Kê PDF Sang Excel & MISA Thông Tư 99/2025" width="100%" />
+    <img src="./assets/og-vn.png" alt="VaultStatement VN v2.2.0 — Chuyển Sao Kê PDF Sang Excel & MISA Thông Tư 99/2025" width="100%" />
   </a>
 </p>
 
@@ -18,8 +18,10 @@
 
 Cuối kỳ quyết toán, việc đưa các file sao kê PDF của doanh nghiệp lên các trang web chuyển đổi online tiềm ẩn rủi ro **lộ Số tài khoản, Số dư, danh sách nhà cung cấp và doanh thu thật**, trong khi copy thủ công sang Excel thường bị **gãy dòng diễn giải, vắt trang, đảo ngược ngày (Techcombank) hoặc lệch cột Nợ/Có**.
 
-**VaultStatement VN (`v2.1.0`)** là phần mềm **thuần mã máy Windows 64-bit độc lập** (`3.0 MB`, không cần `.NET`, bấm đúp chạy ngay không cần cài đặt, **tắt Wi-Fi / rút dây mạng vẫn hoạt động 100%**):
+**VaultStatement VN (`v2.2.0`)** là phần mềm **thuần mã máy Windows 64-bit độc lập** (`3.0 MB`, không cần `.NET`, bấm đúp chạy ngay không cần cài đặt, **tắt Wi-Fi / rút dây mạng vẫn hoạt động 100%**):
 
+- **🔎 Tách riêng Mã Đơn Hàng / Mã QR bằng Regex ra Cột D (`VLOOKUP` / `XLOOKUP`):**
+  - Tích hợp sẵn mẫu 1 chạm cho kế toán bán lẻ / F&B / TMĐT (`VietQR / SePay / VNPay`, `KiotViet / Sapo / POS`, `Shopee / TikTok Shop`, `Mã FT ngân hàng`) và ô nhập **Regex riêng** (tự lưu cấu hình mở lên chạy ngay).
 - **🚀 Lõi Thuần Native `x86-64` Siêu Tốc & Bảo Mật:**
   - Biên dịch trực tiếp toàn bộ bộ bóc tách PDF, kiểm toán số dư `128-bit` và bộ xuất Excel/MISA ra mã máy 64-bit — **nhanh hơn 22–28%** so với các thế hệ trước.
 - **🇻🇳 Xuất thẳng chuẩn nhập khẩu MISA (`_MISA_Import.xlsx`):**
@@ -34,13 +36,13 @@ Cuối kỳ quyết toán, việc đưa các file sao kê PDF của doanh nghi�
 
 ---
 
-## Tải Bộ Cài Độc Lập & Kiểm Tra Mã Băm (`v2.1.0`)
+## Tải Bộ Cài Độc Lập & Kiểm Tra Mã Băm (`v2.2.0`)
 
 > **Lưu ý:** Kho lưu trữ này là cổng phân phối file thực thi chính thức, đối chiếu mã băm an toàn và tiếp nhận yêu cầu mẫu sao kê ngân hàng mới cho **VaultStatement VN**. Phần mềm có sẵn chế độ dùng thử miễn phí không giới hạn thời gian (15 dòng / 1 trang đốt PDF).
 
 | File thực thi | Hệ điều hành | Dung lượng | Mã băm `MD5` | Mã băm `SHA-256` |
 | :--- | :--- | :--- | :--- | :--- |
-| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.0 MB` (`3,088,932 B`) | `2A61DFBB850A5969DEDD45B3674EF8FD` | `BF108F93D8F8BB4E174726CC3F62BC03A007B96F129EB950C12217AF70831B26` |
+| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.0 MB` (`3,153,956 B`) | `8EC1A7D42FCA92D961553B7E0F0DCB10` | `4D4CC3AF6ED15D4CC9ED2C43F1704BD2DAC0720A260845D77E0E92762B8A8FAE` |
 
 Kiểm tra nhanh trên Windows PowerShell:
 ```powershell
