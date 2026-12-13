@@ -1,14 +1,14 @@
-﻿# VaultStatement VN (`v2.2.1`) — Chuyển Sao Kê PDF Sang Excel, Tách Mã QR (VLOOKUP) & MISA Thông Tư 99/2025 (Thuần Native x64, 100% Offline)
+﻿# VaultStatement VN (`v2.3.0`) — Chuyển Sao Kê PDF Sang MISA TT99/2025, Đối Soát Hóa Đơn .XML >= 5 Triệu & Tách Mã QR (Rust WASM + Native x64, 100% Offline)
 
 <p align="center">
   <a href="https://vn.vaultstatement.workers.dev">
-    <img src="./assets/og-vn.png" alt="VaultStatement VN v2.2.1 — Chuyển Sao Kê PDF Sang Excel & MISA Thông Tư 99/2025" width="100%" />
+    <img src="./assets/og-vn.png" alt="VaultStatement VN v2.3.0 — Chuyển Sao Kê PDF Sang Excel, MISA TT99/2025 & Đối Soát Hóa Đơn XML" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://vn.vaultstatement.workers.dev"><strong>🇻🇳 Dùng Thử Ngay Trên Trình Duyệt (15 Dòng Đầu)</strong></a> •
-  <a href="https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe"><strong>⬇ Tải VaultStatement_VN.exe (3.0 MB)</strong></a> •
+  <a href="https://vn.vaultstatement.workers.dev"><strong>🇻🇳 Mở Dùng Ngay Trên Trình Duyệt (Miễn Phí &lt;= 30 Dòng + Tặng 2 Lượt Full Pro)</strong></a> •
+  <a href="https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe"><strong>⬇ Tải VaultStatement_VN.exe (3.2 MB)</strong></a> •
   <a href="https://github.com/kai250890/vaultstatement-vn/releases/latest"><strong>📦 Bản Phát Hành & Mã Băm SHA-256</strong></a>
 </p>
 
@@ -18,7 +18,12 @@
 
 Cuối kỳ quyết toán, việc đưa các file sao kê PDF của doanh nghiệp lên các trang web chuyển đổi online tiềm ẩn rủi ro **lộ Số tài khoản, Số dư, danh sách nhà cung cấp và doanh thu thật**, trong khi copy thủ công sang Excel thường bị **gãy dòng diễn giải, vắt trang, đảo ngược ngày (Techcombank) hoặc lệch cột Nợ/Có**.
 
-**VaultStatement VN (`v2.2.1`)** là phần mềm **thuần mã máy Windows 64-bit độc lập** (`3.0 MB`, không cần `.NET`, bấm đúp chạy ngay không cần cài đặt, **tắt Wi-Fi / rút dây mạng vẫn hoạt động 100%**):
+**VaultStatement VN (`v2.3.0`)** chạy **100% Offline trực tiếp ngay trên trình duyệt (Windows & MacBook qua lõi Rust WebAssembly)** VÀ có bản **thuần mã máy Windows 64-bit độc lập** (`3.2 MB`, không cần `.NET`, bấm đúp chạy ngay không cần cài đặt, **tắt Wi-Fi / rút dây mạng vẫn hoạt động 100%**):
+
+- **🎁 Miễn Phí Vĩnh Viễn Sao Kê `<= 30` Dòng + Tặng `2` Lượt Xuất Full Pro & Vé Quyết Toán `49.000đ`:**
+  - Sao kê từ `30` dòng trở xuống được xuất đủ 100% ra Excel & CSV **miễn phí trọn đời**, tặng kèm **2 lượt Xuất Full Pro** (gồm cả file nhập khẩu MISA TT99 & Sổ đối soát XML) và gói **Vé Quyết Toán 7 Ngày chỉ `49.000đ`** cấp Key VietQR tự động sau 3 giây.
+- **🧾 Tab 3 — Gộp Hóa Đơn Điện Tử `.XML / .ZIP` Tổng Cục Thuế & Đối Soát Ủy Nhiệm Chi `>= 5.000.000đ`:**
+  - Kéo thả hàng trăm file `.xml` hoặc `.zip` (QĐ 1450 / QĐ 78: MISA, Viettel, VNPT...) để bóc tách chi tiết mặt hàng, tự đối soát chéo với Sao kê PDF bắt gọn hóa đơn lẻ `>= 5.000.000đ` thiếu UNC lẫn **bẫy cộng dồn nhiều hóa đơn cùng ngày cùng NCC đạt `>= 5.000.000đ`** (Luật Thuế GTGT 2024 / NĐ 181/2025) và xuất sổ 3 Sheet `_BangKe_DoiSoat_HoaDon_XML.xlsx`.
 
 - **⚠️ Bắt Lệch Số Dư Tới Từng `1đ` & Thanh Lọc Nhanh Phí NH / Lãi TG / Hoàn Tiền:**
   - Tự động tô đỏ dòng sai lệch công thức số dư kèm nhãn độ lệch chính xác (`⚠ Lệch +1đ`, `⚠ Lệch -15.000đ`), có sẵn nút thử **Bẫy Lệch Số Dư (`1đ & Hoàn`)** ngay màn hình đầu và thanh chip lọc 1 chạm **Phí NH (`TK 6427`)**, **Lãi TG (`TK 515`)**, **Hoàn tiền / Đảo GD**, **Có Mã ĐH/QR**.
@@ -38,13 +43,13 @@ Cuối kỳ quyết toán, việc đưa các file sao kê PDF của doanh nghi�
 
 ---
 
-## Tải Bộ Cài Độc Lập & Kiểm Tra Mã Băm (`v2.2.1`)
+## Tải Bộ Cài Độc Lập & Kiểm Tra Mã Băm (`v2.3.0`)
 
-> **Lưu ý:** Kho lưu trữ này là cổng phân phối file thực thi chính thức, đối chiếu mã băm an toàn và tiếp nhận yêu cầu mẫu sao kê ngân hàng mới cho **VaultStatement VN**. Phần mềm có sẵn chế độ dùng thử miễn phí không giới hạn thời gian (15 dòng / 1 trang đốt PDF).
+> **Lưu ý:** Kho lưu trữ này là cổng phân phối file thực thi chính thức, đối chiếu mã băm an toàn và tiếp nhận yêu cầu mẫu sao kê ngân hàng mới cho **VaultStatement VN**. Phần mềm miễn phí vĩnh viễn cho sao kê `<= 30` dòng + tặng `2` lượt Xuất Full Pro (các gói không giới hạn từ `49.000đ / 7 ngày`, `129.000đ / tháng`, `399.000đ / năm`).
 
 | File thực thi | Hệ điều hành | Dung lượng | Mã băm `MD5` | Mã băm `SHA-256` |
 | :--- | :--- | :--- | :--- | :--- |
-| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.0 MB` (`3,167,268 B`) | `FDBF303CEC3F07171456F59ED0A9B9A5` | `59F50859892BEBDC5727533E46B147FC1EBEB07331623428A03E86939FF6B543` |
+| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.2 MB` (`3,361,316 B`) | `AB16EAD75F4FB8963BD343851DFC8B4A` | `29AD4915093E5A5413C8D4D13120092F0E6376535CA1521BCC4D4BE80F6724A9` |
 
 Kiểm tra nhanh trên Windows PowerShell:
 ```powershell
@@ -53,7 +58,7 @@ Get-FileHash .\VaultStatement_VN.exe -Algorithm MD5
 ```
 
 ### Hướng dẫn giữ file khi tải trên Microsoft Edge (Lần đầu)
-Do `VaultStatement_VN.exe` là file thực thi thuần 64-bit độc lập gọn nhẹ (`3.0 MB`, không kèm trình cài đặt rác bên thứ ba):
+Do `VaultStatement_VN.exe` là file thực thi thuần 64-bit độc lập gọn nhẹ (`3.2 MB`, không kèm trình cài đặt rác bên thứ ba):
 1. Nếu trình duyệt Edge báo *"VaultStatement_VN.exe thường không được tải xuống"*, bấm biểu tượng **`•••` ➔ Giữ (Keep) ➔ Hiển thị thêm ➔ Giữ lại bằng mọi giá (Keep anyway)**.
 2. Lần đầu mở trên Windows, nếu SmartScreen hỏi xác nhận, bấm **More info (Thông tin thêm) ➔ Run anyway** sau khi đối chiếu đúng mã `MD5 / SHA-256` ở bảng trên.
 
