@@ -1,8 +1,8 @@
-﻿# VaultStatement VN (`v2.3.0`) — Chuyển Sao Kê PDF Sang MISA TT99/2025, Đối Soát Hóa Đơn .XML >= 5 Triệu & Tách Mã QR (Rust WASM + Native x64, 100% Offline)
+﻿# VaultStatement VN (`v2.3.1`) — Chuyển Sao Kê PDF Sang MISA TT99/2025, Đối Soát Hóa Đơn .XML >= 5 Triệu & Tách Mã QR (Rust WASM + Native x64, 100% Offline)
 
 <p align="center">
   <a href="https://vn.vaultstatement.workers.dev">
-    <img src="./assets/og-vn.png" alt="VaultStatement VN v2.3.0 — Chuyển Sao Kê PDF Sang Excel, MISA TT99/2025 & Đối Soát Hóa Đơn XML" width="100%" />
+    <img src="./assets/og-vn.png" alt="VaultStatement VN v2.3.1 — Chuyển Sao Kê PDF Sang Excel, MISA TT99/2025 & Đối Soát Hóa Đơn XML" width="100%" />
   </a>
 </p>
 
@@ -18,10 +18,12 @@
 
 Cuối kỳ quyết toán, việc đưa các file sao kê PDF của doanh nghiệp lên các trang web chuyển đổi online tiềm ẩn rủi ro **lộ Số tài khoản, Số dư, danh sách nhà cung cấp và doanh thu thật**, trong khi copy thủ công sang Excel thường bị **gãy dòng diễn giải, vắt trang, đảo ngược ngày (Techcombank) hoặc lệch cột Nợ/Có**.
 
-**VaultStatement VN (`v2.3.0`)** chạy **100% Offline trực tiếp ngay trên trình duyệt (Windows & MacBook qua lõi Rust WebAssembly)** VÀ có bản **thuần mã máy Windows 64-bit độc lập** (`3.2 MB`, không cần `.NET`, bấm đúp chạy ngay không cần cài đặt, **tắt Wi-Fi / rút dây mạng vẫn hoạt động 100%**):
+**VaultStatement VN (`v2.3.1`)** chạy **100% Offline trực tiếp ngay trên trình duyệt (Windows & MacBook qua lõi Rust WebAssembly)** VÀ có bản **thuần mã máy Windows 64-bit độc lập** (`3.2 MB`, không cần `.NET`, bấm đúp chạy ngay không cần cài đặt, **tắt Wi-Fi / rút dây mạng vẫn hoạt động 100%**):
 
-- **🎁 Miễn Phí Vĩnh Viễn Sao Kê `<= 30` Dòng + Tặng `2` Lượt Xuất Full Pro & Vé Quyết Toán `49.000đ`:**
-  - Sao kê từ `30` dòng trở xuống được xuất đủ 100% ra Excel & CSV **miễn phí trọn đời**, tặng kèm **2 lượt Xuất Full Pro** (gồm cả file nhập khẩu MISA TT99 & Sổ đối soát XML) và gói **Vé Quyết Toán 7 Ngày chỉ `49.000đ`** cấp Key VietQR tự động sau 3 giây.
+- **🔗 Ghép Cặp Tự Động `1 Key = 1 Phần Mềm .EXE + 1 Trình Duyệt Web`:**
+  - Chỉ cần dán cùng 1 mã `VSVN2.*` sang bên còn lại để tự động ghép dùng chung cả `[1 .exe + 1 Trình duyệt Web]` giữ nguyên hạn gốc (tự chuyển sang trình duyệt mới tối đa `3` lần nếu xóa cache/đổi trình duyệt, tự thu hồi trình duyệt cũ & chống nhảy mã khi cắm màn hình rời).
+- **🎁 Miễn Phí Vĩnh Viễn Sao Kê `<= 30` Dòng + Tặng `2` Lượt Xuất Full Pro:**
+  - Sao kê từ `30` dòng trở xuống được xuất đủ 100% ra Excel & CSV **miễn phí trọn đời** ngay trên Web hoặc `.exe`, tặng kèm **2 lượt Xuất Full Pro** (gồm cả file nhập khẩu MISA TT99 & Sổ đối soát XML).
 - **🧾 Tab 3 — Gộp Hóa Đơn Điện Tử `.XML / .ZIP` Tổng Cục Thuế & Đối Soát Ủy Nhiệm Chi `>= 5.000.000đ`:**
   - Kéo thả hàng trăm file `.xml` hoặc `.zip` (QĐ 1450 / QĐ 78: MISA, Viettel, VNPT...) để bóc tách chi tiết mặt hàng, tự đối soát chéo với Sao kê PDF bắt gọn hóa đơn lẻ `>= 5.000.000đ` thiếu UNC lẫn **bẫy cộng dồn nhiều hóa đơn cùng ngày cùng NCC đạt `>= 5.000.000đ`** (Luật Thuế GTGT 2024 / NĐ 181/2025) và xuất sổ 3 Sheet `_BangKe_DoiSoat_HoaDon_XML.xlsx`.
 
@@ -43,13 +45,13 @@ Cuối kỳ quyết toán, việc đưa các file sao kê PDF của doanh nghi�
 
 ---
 
-## Tải Bộ Cài Độc Lập & Kiểm Tra Mã Băm (`v2.3.0`)
+## Tải Bộ Cài Độc Lập & Kiểm Tra Mã Băm (`v2.3.1`)
 
-> **Lưu ý:** Kho lưu trữ này là cổng phân phối file thực thi chính thức, đối chiếu mã băm an toàn và tiếp nhận yêu cầu mẫu sao kê ngân hàng mới cho **VaultStatement VN**. Phần mềm miễn phí vĩnh viễn cho sao kê `<= 30` dòng + tặng `2` lượt Xuất Full Pro (các gói không giới hạn từ `49.000đ / 7 ngày`, `129.000đ / tháng`, `399.000đ / năm`).
+> **Lưu ý:** Kho lưu trữ này là cổng phân phối file thực thi chính thức, đối chiếu mã băm an toàn và tiếp nhận yêu cầu mẫu sao kê ngân hàng mới cho **VaultStatement VN**. Tiện ích Web & bản `.exe` miễn phí vĩnh viễn cho sao kê `<= 30` dòng + tặng `2` lượt Xuất Full Pro.
 
 | File thực thi | Hệ điều hành | Dung lượng | Mã băm `MD5` | Mã băm `SHA-256` |
 | :--- | :--- | :--- | :--- | :--- |
-| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.2 MB` (`3,361,316 B`) | `AB16EAD75F4FB8963BD343851DFC8B4A` | `29AD4915093E5A5413C8D4D13120092F0E6376535CA1521BCC4D4BE80F6724A9` |
+| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.2 MB` (`3,370,532 B`) | `6286CC975DD094B87BBB8E2EC6A0196A` | `EC4ABEF4B81AD581B19360A6C67E5C26E971379265E51D7CFDF001A1FF90DDD7` |
 
 Kiểm tra nhanh trên Windows PowerShell:
 ```powershell
