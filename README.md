@@ -1,8 +1,8 @@
-﻿# VaultStatement VN (`v2.3.1`) — Chuyển Sao Kê PDF Sang MISA TT99/2025, Đối Soát Hóa Đơn .XML >= 5 Triệu & Tách Mã QR (Rust WASM + Native x64, 100% Offline)
+﻿# VaultStatement VN (`v2.4.0`) — Chuyển Sao Kê PDF Sang MISA TT99/2025, Chống Trùng Gộp Kỳ & Đối Soát Hóa Đơn .XML 2027 (Rust WASM + Native x64, 100% Offline)
 
 <p align="center">
   <a href="https://vn.vaultstatement.workers.dev">
-    <img src="./assets/og-vn.png" alt="VaultStatement VN v2.3.1 — Chuyển Sao Kê PDF Sang Excel, MISA TT99/2025 & Đối Soát Hóa Đơn XML" width="100%" />
+    <img src="./assets/og-vn.png" alt="VaultStatement VN v2.4.0 — Chuyển Sao Kê PDF Sang Excel, MISA TT99/2025 & Đối Soát Hóa Đơn XML" width="100%" />
   </a>
 </p>
 
@@ -18,14 +18,16 @@
 
 Cuối kỳ quyết toán, việc đưa các file sao kê PDF của doanh nghiệp lên các trang web chuyển đổi online tiềm ẩn rủi ro **lộ Số tài khoản, Số dư, danh sách nhà cung cấp và doanh thu thật**, trong khi copy thủ công sang Excel thường bị **gãy dòng diễn giải, vắt trang, đảo ngược ngày (Techcombank) hoặc lệch cột Nợ/Có**.
 
-**VaultStatement VN (`v2.3.1`)** chạy **100% Offline trực tiếp ngay trên trình duyệt (Windows & MacBook qua lõi Rust WebAssembly)** VÀ có bản **thuần mã máy Windows 64-bit độc lập** (`3.2 MB`, không cần `.NET`, bấm đúp chạy ngay không cần cài đặt, **tắt Wi-Fi / rút dây mạng vẫn hoạt động 100%**):
+**VaultStatement VN (`v2.4.0`)** chạy **100% Offline trực tiếp ngay trên trình duyệt (Windows & MacBook qua lõi Rust WebAssembly)** VÀ có bản **thuần mã máy Windows 64-bit độc lập** (`3.28 MB`, không cần `.NET`, bấm đúp chạy ngay không cần cài đặt, **tắt Wi-Fi / rút dây mạng vẫn hoạt động 100%**):
 
+- **🔁 Chống Trùng Vân Tay Khi Gộp Sao Kê Chồng Ngày & Cảnh Báo Kép Hoàn Phí NH (`TK Có 6427`):**
+  - Khóa vân tay `Ngày + Mã CT + Số tiền + Số dư chạy` bắt chính xác dòng lặp khi gộp nhiều file sao kê chồng ngày (tự lật chuẩn sao kê ngược thời gian & file chọn lệch thứ tự, `0` báo trùng oan 2 khách CK trùng tiền cùng ngày, `0` tự xóa âm thầm, có nút loại 1 chạm + Hoàn tác chốt khớp 4 số tổng kỳ); tự định khoản hoàn phí NH vào `TK Có 6427` kèm cảnh báo kép trên MISA TT99/2025.
 - **🔗 Ghép Cặp Tự Động `1 Key = 1 Phần Mềm .EXE + 1 Trình Duyệt Web`:**
   - Chỉ cần dán cùng 1 mã `VSVN2.*` sang bên còn lại để tự động ghép dùng chung cả `[1 .exe + 1 Trình duyệt Web]` giữ nguyên hạn gốc (tự chuyển sang trình duyệt mới tối đa `3` lần nếu xóa cache/đổi trình duyệt, tự thu hồi trình duyệt cũ & chống nhảy mã khi cắm màn hình rời).
 - **🎁 Miễn Phí Vĩnh Viễn Sao Kê `<= 30` Dòng + Tặng `2` Lượt Xuất Full Pro:**
   - Sao kê từ `30` dòng trở xuống được xuất đủ 100% ra Excel & CSV **miễn phí trọn đời** ngay trên Web hoặc `.exe`, tặng kèm **2 lượt Xuất Full Pro** (gồm cả file nhập khẩu MISA TT99 & Sổ đối soát XML).
-- **🧾 Tab 3 — Gộp Hóa Đơn Điện Tử `.XML / .ZIP` Tổng Cục Thuế & Đối Soát Ủy Nhiệm Chi `>= 5.000.000đ`:**
-  - Kéo thả hàng trăm file `.xml` hoặc `.zip` (QĐ 1450 / QĐ 78: MISA, Viettel, VNPT...) để bóc tách chi tiết mặt hàng, tự đối soát chéo với Sao kê PDF bắt gọn hóa đơn lẻ `>= 5.000.000đ` thiếu UNC lẫn **bẫy cộng dồn nhiều hóa đơn cùng ngày cùng NCC đạt `>= 5.000.000đ`** (Luật Thuế GTGT 2024 / NĐ 181/2025) và xuất sổ 3 Sheet `_BangKe_DoiSoat_HoaDon_XML.xlsx`.
+- **🧾 Tab 3 — Gộp Hóa Đơn Điện Tử `.XML / .ZIP` (NĐ 70 & TT 32/2025) & Bắt Lỗi Thuế GTGT `8%` Năm 2027 (`CV 20931/BTC-CST`):**
+  - Kéo thả hàng trăm file `.xml` hoặc `.zip` (MISA, Viettel, VNPT, Mẫu `7` TMĐT `7K27X...`) để đối soát chéo 2 pha với Sao kê PDF bắt gọn hóa đơn lẻ `>= 5.000.000đ` thiếu UNC, **bẫy cộng dồn cùng ngày cùng NCC `>= 5.000.000đ`** (Luật GTGT 2024, NĐ 181/2025, NĐ 320/2025 & NĐ 441/2026), cảnh báo hóa đơn từ **`01/01/2027`** còn xuất nhầm GTGT `8%` (CV `20931/BTC-CST`) và xuất sổ 3 Sheet `_BangKe_DoiSoat_HoaDon_XML.xlsx`.
 
 - **⚠️ Bắt Lệch Số Dư Tới Từng `1đ` & Thanh Lọc Nhanh Phí NH / Lãi TG / Hoàn Tiền:**
   - Tự động tô đỏ dòng sai lệch công thức số dư kèm nhãn độ lệch chính xác (`⚠ Lệch +1đ`, `⚠ Lệch -15.000đ`), có sẵn nút thử **Bẫy Lệch Số Dư (`1đ & Hoàn`)** ngay màn hình đầu và thanh chip lọc 1 chạm **Phí NH (`TK 6427`)**, **Lãi TG (`TK 515`)**, **Hoàn tiền / Đảo GD**, **Có Mã ĐH/QR**.
@@ -45,13 +47,13 @@ Cuối kỳ quyết toán, việc đưa các file sao kê PDF của doanh nghi�
 
 ---
 
-## Tải Bộ Cài Độc Lập & Kiểm Tra Mã Băm (`v2.3.1`)
+## Tải Bộ Cài Độc Lập & Kiểm Tra Mã Băm (`v2.4.0`)
 
 > **Lưu ý:** Kho lưu trữ này là cổng phân phối file thực thi chính thức, đối chiếu mã băm an toàn và tiếp nhận yêu cầu mẫu sao kê ngân hàng mới cho **VaultStatement VN**. Tiện ích Web & bản `.exe` miễn phí vĩnh viễn cho sao kê `<= 30` dòng + tặng `2` lượt Xuất Full Pro.
 
 | File thực thi | Hệ điều hành | Dung lượng | Mã băm `MD5` | Mã băm `SHA-256` |
 | :--- | :--- | :--- | :--- | :--- |
-| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.2 MB` (`3,370,532 B`) | `6286CC975DD094B87BBB8E2EC6A0196A` | `EC4ABEF4B81AD581B19360A6C67E5C26E971379265E51D7CFDF001A1FF90DDD7` |
+| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.28 MB` (`3,440,676 B`) | `42C40416A3A493D784BAD81079254326` | `59F177A54B61C99FFA35E9F106532C9BFCEB1F4224A598BC0EF9E44076BF1D53` |
 
 Kiểm tra nhanh trên Windows PowerShell:
 ```powershell
