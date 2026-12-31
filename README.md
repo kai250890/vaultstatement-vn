@@ -1,14 +1,14 @@
-﻿# VaultStatement VN (`v2.4.0`) — Chuyển Sao Kê PDF Sang MISA TT99/2025, Chống Trùng Gộp Kỳ & Đối Soát Hóa Đơn .XML 2027 (Rust WASM + Native x64, 100% Offline)
+﻿# VaultStatement VN (`v2.5.0`) — Chuyển Sao Kê PDF Sang MISA TT99/2025, Tách Lô POS/Ví MDR, Bù Trừ TK 1388 & Đối Soát Hóa Đơn .XML 2027 (Rust WASM + Native x64, 100% Offline)
 
 <p align="center">
   <a href="https://vn.vaultstatement.workers.dev">
-    <img src="./assets/og-vn.png" alt="VaultStatement VN v2.4.0 — Chuyển Sao Kê PDF Sang Excel, MISA TT99/2025 & Đối Soát Hóa Đơn XML" width="100%" />
+    <img src="./assets/og-vn.png" alt="VaultStatement VN v2.5.0 — Chuyển Sao Kê PDF Sang Excel, MISA TT99/2025 & Đối Soát Hóa Đơn XML" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://vn.vaultstatement.workers.dev"><strong>🇻🇳 Mở Dùng Ngay Trên Trình Duyệt (Miễn Phí &lt;= 30 Dòng + Tặng 2 Lượt Full Pro)</strong></a> •
-  <a href="https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe"><strong>⬇ Tải VaultStatement_VN.exe (3.2 MB)</strong></a> •
+  <a href="https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe"><strong>⬇ Tải VaultStatement_VN.exe (3.35 MB)</strong></a> •
   <a href="https://github.com/kai250890/vaultstatement-vn/releases/latest"><strong>📦 Bản Phát Hành & Mã Băm SHA-256</strong></a>
 </p>
 
@@ -18,8 +18,11 @@
 
 Cuối kỳ quyết toán, việc đưa các file sao kê PDF của doanh nghiệp lên các trang web chuyển đổi online tiềm ẩn rủi ro **lộ Số tài khoản, Số dư, danh sách nhà cung cấp và doanh thu thật**, trong khi copy thủ công sang Excel thường bị **gãy dòng diễn giải, vắt trang, đảo ngược ngày (Techcombank) hoặc lệch cột Nợ/Có**.
 
-**VaultStatement VN (`v2.4.0`)** chạy **100% Offline trực tiếp ngay trên trình duyệt (Windows & MacBook qua lõi Rust WebAssembly)** VÀ có bản **thuần mã máy Windows 64-bit độc lập** (`3.28 MB`, không cần `.NET`, bấm đúp chạy ngay không cần cài đặt, **tắt Wi-Fi / rút dây mạng vẫn hoạt động 100%**):
+**VaultStatement VN (`v2.5.0`)** chạy **100% Offline trực tiếp ngay trên trình duyệt (Windows & MacBook qua lõi Rust WebAssembly)** VÀ có bản **thuần mã máy Windows 64-bit độc lập** (`3.35 MB`, không cần `.NET`, bấm đúp chạy ngay không cần cài đặt, **tắt Wi-Fi / rút dây mạng vẫn hoạt động 100%**):
 
+- **💳 Tách Lô Quyết Toán POS / Ví `T+1` Đã Trừ Phí MDR & Bù Trừ `1-1` Cặp UNC Lỗi + Hoàn Trả `TK 1388` (`Mới trên v2.5.0`):**
+  - Tự tách riêng các khoản quyết toán lô POS / Ví điện tử (`POS365`, `VNPAY`, `MoMo`, `ShopeePay`, `ZaloPay`, `Payoo`, `mPOS`) giúp kế toán bán lẻ/F&B đối chiếu doanh thu gộp trước phí MDR mà không lẫn với khách lẻ quét QR; tự ghép `1-1` cặp lệnh chi lỗi + NH hoàn trả trong ngày vào **`TK 1388`** tự triệt tiêu `0đ` (không cộng dồn oan ngưỡng `>= 5.000.000đ`/ngày và không khớp nhầm vào UNC Hóa đơn `.XML`).
+  - Bổ sung kiểm tra Ngày lập `<NLap>` vs Ngày ký số `<SigningTime>` CKS người bán lệch kỳ tháng/năm hoặc ký chậm `>= 5` ngày (`NĐ 70/2025`, `NĐ 254/2026` & `NĐ 310/2025`) và cập nhật `CV 21279/BTC-CST` (`25/12/2026`) cho mốc thuế GTGT `10%` từ `01/01/2027` (hỗ trợ cả `<TSuat>KHAC:8%</TSuat>` QĐ 1450/1510).
 - **🔁 Chống Trùng Vân Tay Khi Gộp Sao Kê Chồng Ngày & Cảnh Báo Kép Hoàn Phí NH (`TK Có 6427`):**
   - Khóa vân tay `Ngày + Mã CT + Số tiền + Số dư chạy` bắt chính xác dòng lặp khi gộp nhiều file sao kê chồng ngày (tự lật chuẩn sao kê ngược thời gian & file chọn lệch thứ tự, `0` báo trùng oan 2 khách CK trùng tiền cùng ngày, `0` tự xóa âm thầm, có nút loại 1 chạm + Hoàn tác chốt khớp 4 số tổng kỳ); tự định khoản hoàn phí NH vào `TK Có 6427` kèm cảnh báo kép trên MISA TT99/2025.
 - **🔗 Ghép Cặp Tự Động `1 Key = 1 Phần Mềm .EXE + 1 Trình Duyệt Web`:**
@@ -47,13 +50,13 @@ Cuối kỳ quyết toán, việc đưa các file sao kê PDF của doanh nghi�
 
 ---
 
-## Tải Bộ Cài Độc Lập & Kiểm Tra Mã Băm (`v2.4.0`)
+## Tải Bộ Cài Độc Lập & Kiểm Tra Mã Băm (`v2.5.0`)
 
 > **Lưu ý:** Kho lưu trữ này là cổng phân phối file thực thi chính thức, đối chiếu mã băm an toàn và tiếp nhận yêu cầu mẫu sao kê ngân hàng mới cho **VaultStatement VN**. Tiện ích Web & bản `.exe` miễn phí vĩnh viễn cho sao kê `<= 30` dòng + tặng `2` lượt Xuất Full Pro.
 
 | File thực thi | Hệ điều hành | Dung lượng | Mã băm `MD5` | Mã băm `SHA-256` |
 | :--- | :--- | :--- | :--- | :--- |
-| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.28 MB` (`3,440,676 B`) | `42C40416A3A493D784BAD81079254326` | `59F177A54B61C99FFA35E9F106532C9BFCEB1F4224A598BC0EF9E44076BF1D53` |
+| [`VaultStatement_VN.exe`](https://vn.vaultstatement.workers.dev/VaultStatement_VN.exe) | Windows 10/11 (64-bit, Thuần Native) | `3.35 MB` (`3,507,748 B`) | `45F2C1B0CDC915005E5FC81E42F12478` | `CE6F2B311A94D579D2451406C10C8D5450ED5F9D3DBBD59E6B89A61CA298561D` |
 
 Kiểm tra nhanh trên Windows PowerShell:
 ```powershell
